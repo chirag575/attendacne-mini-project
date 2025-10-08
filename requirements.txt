@@ -1,0 +1,12 @@
+numpy
+opencv-contrib-python
+opencv-python
+openpyxl
+pandas
+pillow
+pyttsx3
+SpeechRecognition
+pyaudio
+flask
+flask_migrate
+
